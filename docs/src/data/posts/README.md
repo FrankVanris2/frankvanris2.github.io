@@ -25,10 +25,6 @@ Second paragraph with more details about your week.
 Third paragraph to wrap things up. Tot weekend allemaal!
 ```
 
-### Option 2: Continue Using `src/data/updates.js`
-
-The old method still works! If markdown files exist, they take priority. Otherwise, the system falls back to `updates.js`.
-
 ## Frontmatter Fields
 
 - **id** (required): Unique number, increment from the last post

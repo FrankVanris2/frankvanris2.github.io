@@ -1,5 +1,4 @@
 import React from 'react';
-import { updates as legacyUpdates } from "../data/updates";
 import { articles } from "../data/articles";
 import { loadPosts } from "../utils/postLoader";
 import UpdateCard from "../components/UpdateCard";
@@ -7,16 +6,7 @@ import ArticleCard from "../components/ArticleCard";
 import '../styles/Updates.css';
 
 const Updates = () => {
-    // Try to load posts from markdown files, fallback to legacy updates.js
-    let updates;
-    try {
-        const markdownPosts = loadPosts();
-        // If we have markdown posts, use them; otherwise use legacy
-        updates = markdownPosts.length > 0 ? markdownPosts : legacyUpdates;
-    } catch (error) {
-        console.warn('Failed to load markdown posts, using legacy updates.js:', error);
-        updates = legacyUpdates;
-    }
+    const updates = loadPosts();
 
     const latestUpdates = updates.slice(0, 4); // show 3 newest
     const latestArticles = articles.slice(0, 5);
