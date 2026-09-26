@@ -15,6 +15,15 @@ const Projects = () => {
     ];
     const whatsAppCustomChannelTechStack = ["Microsoft Dynamics 365 Customer Insights - Journeys","Microsoft Power Apps", "Dataverse", "Dataverse Plugins", "Azure Functions", "REST APIs", "Meta Graph API", "Model-Driven App", "JavaScript", "C#", "XML"]
 
+    // TU Delft Education Template Extended
+    const tuDelftDescription = [
+        "For the past six months, I have been hard at work developing essential features for the education template we have been building for one of our clients at Intouch365. As the Technical Developer on the project, I designed and architected the Data Validation mechanic on top of the Account and Contact tables, ensuring that changes to sensitive data go through a proper review process.",
+        "To support this, I created the necessary client-side scripts to lock certain fields from being edited directly, and added a new ribbon button on both the Account and Contact forms so users can send a change request straight to a data validator. Behind the scenes, numerous Power Automate flows handle the background operations, determining which data validators should receive the notification to act on a given change request.",
+        "Beyond the validation flow itself, I configured new environment variables to keep the solution flexible across environments and worked extensively with plugins and business rules to keep the model-driven app's core functionality reliable and maintainable.",
+        "Overall, the TU Delft Education Template Extended showcases a well-architected data validation system built on the Power Platform, combining plugins, client-side scripting, and Power Automate to create a smooth and secure change management process for our client."
+    ];
+    const tuDelftTechStack = ["Power Automate", "Model-Driven Application", "Client-Side Scripting", "Plugins", "C#", "Problem-Solving", "Data Modeling", "Business Rules", "Dataverse", "Environment Variables", "Ribbon Customization", "JavaScript"]
+
     // Resource Management System
     const resourceManagementDescription = [
         "The Resource Management Planner is a comprehensive Model-Driven App that is used to keep track of the current resources of the company. It is built using Microsoft Power Apps, Power Automate, and Dataverse. The app allows users to easily manage and keep track of their hours within projects and assignments related to those projects.",
@@ -70,6 +79,14 @@ const Projects = () => {
                     description={whatsAppCustomChannelDescription}
                     imageSrc="/intouch_meta.png"
                     alignment="left"
+                />
+
+                <ProjectCard
+                    title="TU Delft Education Template Extended"
+                    tags={tuDelftTechStack}
+                    description={tuDelftDescription}
+                    imageSrc="/TUDelft_Intouch.png"
+                    alignment="right"
                 />
             </div>
 
