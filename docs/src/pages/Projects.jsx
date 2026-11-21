@@ -4,6 +4,15 @@ import ProjectCard from '../components/ProjectCard';
 
 const Projects = () => {
 
+    // Universiteit Leiden Power Automate Data import Implementation
+    const LeidenDataImportDescription = [
+        "For Universiteit Leiden, I was tasked with proposing a functional design to automate two data import processes that the university had previously handled manually. I designed two Power Automate flows to significantly reduce the hours required for this workload, and the proposal was accepted.",
+        "The first flow handles an inbound push from Unibuddy, an education technology platform that connects prospective students with current students and alumni through peer-to-peer chat, community tools, and ambassador-led engagement. I built the flow to establish a secure connection to the Unibuddy API, retrieve the relevant data, and import it directly into the landing entity.",
+        "The second flow manages a pull from Student Speak, another education technology platform focused on connecting institutions with prospective students. Rather than relying on an inbound HTTP trigger, I designed a scheduled trigger that calls the Student Speak API on a recurring basis to retrieve any data updated within the past 24 hours, keeping the landing entity continuously up to date.",
+        "To keep API credentials secure, I integrated Azure Key Vault into 1 flow rather than storing sensitive keys directly within Power Automate. Overall, this project allowed Universiteit Leiden to eliminate a significant amount of manual data entry, resulting in automations that are efficient, reliable, and easy to maintain for years to come."
+    ];
+    const LeidenDataImportTechStack = ["Microsoft Power Automate", "REST APIs", "HTTP Trigger", "JSON", "Data Integration", "Problem-Solving", "Automation", "Azure Key Vault"]
+
     // Intouch365 WhatsApp Integrated Custom Channel for CI-J
     const whatsAppCustomChannelDescription =[
         "The WhatsApp Integrated Custom Channel for Dynamics 365 Customer Insights - Journeys (CI-J) enables seamless, real-time customer communication directly inside marketing journeys.",
@@ -73,11 +82,12 @@ const Projects = () => {
 
             <div className="current-project-section">
                 <h2 className="section-title">🚧 Project Currently Under Development</h2>
+
                 <ProjectCard
-                    title="Intouch365 WhatsApp Integrated Custom Channel for CI-J"
-                    tags={whatsAppCustomChannelTechStack}
-                    description={whatsAppCustomChannelDescription}
-                    imageSrc="/intouch_meta.png"
+                    title="Universiteit Leiden Power Automate Data Import Implementation"
+                    tags={LeidenDataImportTechStack}
+                    description={LeidenDataImportDescription}
+                    imageSrc="/Leiden_Intouch.png"
                     alignment="left"
                 />
 
@@ -92,6 +102,15 @@ const Projects = () => {
 
             <div className="maintained-projects-section">
                 <h2 className="section-title">🔧 Maintained Projects</h2>
+
+                <ProjectCard
+                    title="Intouch365 WhatsApp Integrated Custom Channel for CI-J"
+                    tags={whatsAppCustomChannelTechStack}
+                    description={whatsAppCustomChannelDescription}
+                    imageSrc="/intouch_meta.png"
+                    alignment="left"
+                />
+
                 <ProjectCard
                     title="Intouch365 Resource Management Planner"
                     tags={resourceManagementTechStack}

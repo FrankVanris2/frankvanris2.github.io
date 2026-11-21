@@ -49,7 +49,7 @@ const Experience = () => {
                 <LevelBar skill="HTML" level="Apprentice" />
                 <LevelBar skill="CSS" level="Apprentice" />
                 <LevelBar skill="Java" level="Journeyman" />
-                <LevelBar skill="C#" level="Apprentice" />
+                <LevelBar skill="C#" level="Journeyman" />
                 <LevelBar skill="Arm Assembly" level="Novice" />
                 <LevelBar skill="SQL" level="Novice" />
             
@@ -59,7 +59,7 @@ const Experience = () => {
                 <LevelBar skill="TensorFlow" level="Apprentice" />
                 <LevelBar skill="KNN" level="Apprentice" />
                 <LevelBar skill="AWS" level="Journeyman" />
-                <LevelBar skill="Azure" level="Apprentice" />
+                <LevelBar skill="Azure" level="Journeyman" />
                 <LevelBar skill="React" level="Journeyman" />
                 <LevelBar skill="Node.js" level="Apprentice" />
                 <LevelBar skill="Django" level="Novice" />
@@ -70,7 +70,10 @@ const Experience = () => {
                 <LevelBar skill="Power Platform" level="Journeyman" />
                 <LevelBar skill="Power Automate" level="Journeyman" />
                 <LevelBar skill="Power Pages" level="Journeyman" />
-                
+                <LevelBar skill="Power Components Framework (PCF)" level="Journeyman" />
+                <LevelBar skill="Dataverse Plugin Development" level="Journeyman" />
+                <LevelBar skill="Model-Driven App Client-Side Scripting" level="Journeyman" />
+
                 <h2>Development Environments 🏗️</h2>
                 <p>I have worked on a lot of environments. The following are the environments that I have experience in.</p>
                 <LevelBar skill="Visual Studio Code" level="Expert" />
@@ -83,6 +86,7 @@ const Experience = () => {
                 <LevelBar skill="Jupyter Notebook" level="Journeyman" />
                 <LevelBar skill="Github" level="Expert" />
                 <LevelBar skill="Git" level="Expert" />
+                <LevelBar skill="Claude Code" level="Journeyman" />
 
                 <h2>Operating Systems 📇</h2>
                 <p>These are the operating systems I have worked on before.</p>
@@ -91,6 +95,18 @@ const Experience = () => {
                 <LevelBar skill="FreeRTOS" level="Apprentice" />
                 <LevelBar skill="Raspberry Pi OS" level="Journeyman" />
                 <LevelBar skill="Bare-Metal" level="Novice" />
+
+                <h2>LLM Models 🤖</h2>
+                <p>These are the LLM Models I have worked with or have knowledge of. </p>
+                <LevelBar skill="Claude Opus 5.5" level="Expert" />
+                <LevelBar skill="Gemini Pro 3.1" level="Expert" />
+                <LevelBar skill="Bard" level="Journeyman" />
+                <LevelBar skill="ChatGPT Luna 6.1" level="Journeyman" />
+
+                <h2>Agentic Development 🧠</h2>
+                <p>These are the skills I have developed around building and working with AI agents.</p>
+                <LevelBar skill="AI Agent Development" level="Apprentice" />
+                <LevelBar skill="MCP (Model Context Protocol) Development" level="Novice" />
 
                 <h2>Development Methods 📜</h2>
                 <p>These are the Development methodologies that I have worked with or have knowledge of.</p>
