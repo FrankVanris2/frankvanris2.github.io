@@ -1,28 +1,22 @@
-import React,  {useState} from "react";
-import Modal from "./Modal";
+import React from "react";
+import { Link } from "react-router-dom";
+import { getArticlePath, getExcerpt, resolveImage } from "../utils/articleUtils";
 import "../styles/ArticleCard.css";
 
-const ArticleCard = ({title, date, content, image}) => {
-    const [isOpen, setIsOpen] = useState(false);
+/** Preview of an article. "Read More" opens the article's own page. */
+const ArticleCard = ({ article }) => {
+    const { title, date, content, image } = article;
+    const imageSrc = resolveImage(image);
 
     return (
         <div className="article-card">
-            {image && <img src={image} alt={title} className="article-image" loading="lazy" />}
+            {imageSrc && <img src={imageSrc} alt={title} className="article-image" loading="lazy" />}
             <h2>{title}</h2>
             <h3>{date}</h3>
-            <p>{content[0]}</p>
-            <button className="read-more-btn" onClick={() => setIsOpen(true)}>
+            <p>{getExcerpt(content)}</p>
+            <Link to={getArticlePath(article)} className="read-more-btn">
                 Read More
-            </button>
-
-            <Modal isOpen={isOpen} onClose={() => setIsOpen(false)}>
-                <h2>{title}</h2>
-                <h3>{date}</h3>
-                {image && <img src={image} alt={title} className="article-image" loading="lazy" />}
-                {content.map((paragraph, index) => (
-                    <p key={index} dangerouslySetInnerHTML={{ __html: paragraph }}></p>
-                ))}
-            </Modal>
+            </Link>
         </div>
     );
 };

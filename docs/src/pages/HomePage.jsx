@@ -82,7 +82,7 @@ function HomePage()  {
                 <div className="articles-scroll">
                     {articles.slice(0, 10).map(article => (
                     <div key={article.id} className="article-block">
-                        <ArticleCard {...article} />
+                        <ArticleCard article={article} />
                     </div>
                     ))}
                 </div>

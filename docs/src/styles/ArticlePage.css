@@ -1,0 +1,97 @@
+.article-page {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 30px 20px 60px;
+    font-family: 'Segoe UI Mono', 'Roboto Mono', Menlo, monospace;
+}
+
+.article-back-link {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: var(--accent-2);
+    text-decoration: none;
+}
+
+.article-back-link:hover {
+    color: var(--accent);
+    text-decoration: underline;
+}
+
+.article-page h1 {
+    font-size: 2rem;
+    line-height: 1.25;
+    margin-bottom: 6px;
+}
+
+.article-date {
+    margin-bottom: 20px;
+}
+
+.article-page-image {
+    width: 100%;
+    max-height: 380px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 24px;
+    box-shadow: 0 0 20px rgba(57,255,202,0.15);
+}
+
+.article-body h2 {
+    font-size: 1.45rem;
+    margin: 40px 0 14px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid rgba(57,255,202,0.2);
+}
+
+.article-body p,
+.article-body li {
+    line-height: 1.75;
+    font-size: 1rem;
+}
+
+.article-body p {
+    margin: 0 0 16px;
+}
+
+.article-body ul,
+.article-body ol {
+    margin: 0 0 16px;
+    padding-left: 26px;
+}
+
+.article-body li {
+    margin-bottom: 8px;
+}
+
+.article-body em {
+    color: var(--muted);
+}
+
+.article-body a,
+.article-references a {
+    color: var(--accent-2);
+    word-break: break-word;
+}
+
+.article-body a:hover,
+.article-references a:hover {
+    color: var(--accent);
+}
+
+.article-references {
+    margin-top: 50px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(57,255,202,0.2);
+}
+
+.article-references h2 {
+    font-size: 1.3rem;
+}
+
+.article-references ol {
+    padding-left: 26px;
+}
+
+.article-references li {
+    margin-bottom: 10px;
+}

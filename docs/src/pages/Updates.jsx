@@ -28,14 +28,14 @@ const Updates = () => {
             <h2>Latest Articles</h2>
             <div className="articles-scroll">
                 {latestArticles.map(article => (
-                    <ArticleCard key={article.id} {...article} />
+                    <ArticleCard key={article.id} article={article} />
                 ))}
             </div>
             
             <h3>Old Articles</h3>
             <div className="recent-scroll old-articles">
                 {oldArticles.map(article => (
-                    <ArticleCard key={article.id} {...article} />
+                    <ArticleCard key={article.id} article={article} />
                 ))}
             </div>
             

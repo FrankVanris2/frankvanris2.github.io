@@ -5,6 +5,7 @@ import AboutMe from './pages/AboutMe';
 import Experience from './pages/Experience';
 import Projects from './pages/Projects';
 import Updates from './pages/Updates';
+import ArticlePage from './pages/ArticlePage';
 import PongGame from './pages/PongGame';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 
@@ -34,6 +35,7 @@ function App() {
         <Route path="/experience" element={<Experience />} />
         <Route path="/projects" element={<Projects />} />
         <Route path="/weekly_updates" element={<Updates />} />
+        <Route path="/articles/:slug" element={<ArticlePage />} />
         <Route path="/pong" element={<PongGame />} />
       </Routes>     
     </BrowserRouter> 
