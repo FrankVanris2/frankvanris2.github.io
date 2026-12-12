@@ -1,9 +1,10 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
+import prerenderMeta from './scripts/prerenderMeta.js'
 
 export default defineConfig({
   base: "/",
-  plugins: [react()],
+  plugins: [react(), prerenderMeta()],
   build: {
     rollupOptions: {
       output: {
