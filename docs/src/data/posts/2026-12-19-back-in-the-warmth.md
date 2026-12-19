@@ -1,0 +1,16 @@
+---
+id: 46
+date: "19/12/2026"
+title: "A Cold Apartment, a Busy Week, and Plenty of Progress"
+image: null
+---
+
+Hello everyone, I'm glad to be back and posting! I know it's been a while since my usual weekly blog. I had some technical difficulties with the heater in my apartment, and with my room sitting at roughly 5–10 °C during the day, my motivation to write a post sadly took a hit. On top of that, I wanted to take the time to revise an article I recently published. If you haven't checked it out yet, I definitely recommend <a href="/articles/the-future-is-already-here-how-ai-agents-are-changing-software-development">giving it a read</a> ;)
+
+This past week has been quite bountiful, if I do say so myself. A lot has happened, and much of it I'm able to share with you all. I've been working heavily on the Universiteit Leiden project, where I'm automating a total of two processes within the organization. Two standard APIs are called to store data in a landing entity for the organization, and this week came down to testing the ingestion flows I developed and making any changes or additions the team needed. I was also busy writing new functional documentation for TU Delft, as well as developing and testing a Power Automate flow that sends custom journeys to prospective students who were on the waitlist for a session. On top of that, I put a lot of work into some new renditions of the support portal, which I can't share too many details about just yet. Stay tuned for a Version 3.0 release by the end of this year ;)
+
+Beyond all the progress at Intouch365, I also finally finished writing an article! Writing one is no easy task, especially when you're only writing one or two paragraphs per day, researching the topic, and making sure every revision still makes sense to the reader. It's hard to account for the number of hours it took, since I worked on it on and off, but I tried to write at least one paragraph a day for each point I wanted to make. Above all, I wanted to make myself as clear as possible. The way LLMs are changing how we develop software is something I really wanted to talk about, especially with the release of the latest models from OpenAI and Anthropic, and now with the release of 6.3 Astra, there's even more that an LLM can do. I might write more about how AI is revolutionizing the world of software development in the future, but for now I'll be taking another short pause from article writing.
+
+With these major projects and my personal writing shaping me into a better developer each day, the game I've been developing has also seen major improvements. I've already added numerous customization options: the host can now change the size of the maze and choose an AI-controlled enemy instead of having a player take on that role. I've also implemented proximity voice logic and the actual enemy AI behavior. I can say without a doubt that I'll be able to make an official release of the game next year. I still have a couple more features to develop from my backlog, and most of them will be kept secret until they're out, so stay tuned!
+
+Overall, it's been a very productive week, and I can't wait to share more news in the coming weeks. Happy holidays, everyone, and tot volgende weekend allemaal!

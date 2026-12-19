@@ -59,6 +59,15 @@ const Projects = () => {
     ];
     const websiteTechStack = ["React", "Typescript", "JavaScript", "CSS", "HTML", "JSON"]
 
+    // Godot Proximity Voice addon
+    const proximityVoiceDescription = [
+        "Proximity Voice is an open-source addon for Godot 4.6 that brings proximity voice chat to multiplayer games. I originally built it for the maze game I've been developing, and later packaged it as a standalone plugin so other developers can drop it into their own projects. Version 1.0.0 is published on the official Godot Asset Library under the MIT license.",
+        "Each player's microphone is captured and sent to the host, which relays the audio only to players within hearing range. On the listener's side, the voice is played back as 3D positional audio from the speaker's avatar, so voices naturally fade and move with distance. Voice traffic runs on its own unreliable-ordered RPC channel and works with any MultiplayerPeer, including ENet.",
+        "The addon supports both push-to-talk and voice activity detection, per-player mute and volume controls, and a microphone and speaker device picker with a live input level meter. It ships with a ready-made voice panel UI, a two-instance demo scene, and a set of hooks (avatar resolver, hearing rules, roster and name providers) that let developers fit it to their own game's architecture.",
+        "Going forward, I plan to keep maintaining the addon alongside my game, with compressed audio through a codec such as Opus being a natural next step beyond the current 16-bit PCM stream."
+    ];
+    const proximityVoiceTechStack = ["Godot 4.6", "GDScript", "Multiplayer Networking", "ENet", "RPC", "3D Positional Audio", "Voice Activity Detection", "Plugin Development", "Open Source"]
+
     // FollowBot Specific elements
     const followBotDescription = [
         "My team and I developed FollowBot, an autonomous robot designed to follow a person while avoiding obstacles. As our college capstone, we built both the hardware and software—3D‑printing custom parts in Fusion360 and FreeCAD, and prototyping early functionality with PlatformIO on an Arduino Uno Rev4 WiFi. We also created a React website with a Flask API to interact with the robot, with plans for a future mobile app.",
@@ -136,6 +145,18 @@ const Projects = () => {
                     alignment="right"
                     links={[
                         {text: "Frank Vanris Website Repo", url: "https://github.com/FrankVanris2/frankvanris2.github.io"}
+                    ]}
+                />
+
+                <ProjectCard
+                    title="Godot Proximity Voice"
+                    tags={proximityVoiceTechStack}
+                    description={proximityVoiceDescription}
+                    imageSrc="/ProximityVoice.png"
+                    alignment="left"
+                    links={[
+                        { text: "Godot Asset Library", url: "https://godotengine.org/asset-library/asset/5671" },
+                        { text: "Godot Proximity Voice Repo", url: "https://github.com/FrankVanris2/godot-proximity-voice" }
                     ]}
                 />
             </div>
